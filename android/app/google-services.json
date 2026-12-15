@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "983826551420",
+    "project_id": "brightsteps-8db20",
+    "storage_bucket": "brightsteps-8db20.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983826551420:android:fd5e608f39081e3c136ff9",
+        "android_client_info": {
+          "package_name": "com.brightsteps.brightsteps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0np5LPvjkpZOnHmTk-HvVJ4Hpzr24Gq0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
