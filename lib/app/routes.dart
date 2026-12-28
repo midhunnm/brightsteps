@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+
 import '../features/authentication/presentation/login_screen.dart';
 import '../features/parent/presentation/parent_home_screen.dart';
 import '../features/child/presentation/child_home_screen.dart';
@@ -7,10 +8,12 @@ import '../features/assessment/presentation/assessment_screen.dart';
 import '../features/dashboard/presentation/dashboard_screen.dart';
 import '../features/reports/presentation/reports_screen.dart';
 import '../core/widgets/splash_screen.dart';
+import '../features/authentication/presentation/register_screen.dart';
 
 class AppRoutes {
   static const splash = '/';
   static const login = '/login';
+  static const register = '/register';
   static const parentHome = '/parent';
   static const childHome = '/child';
   static const questionnaire = '/questionnaire';
@@ -21,6 +24,7 @@ class AppRoutes {
   static final Map<String, WidgetBuilder> routes = {
     splash: (_) => const SplashScreen(),
     login: (_) => const LoginScreen(),
+    register: (_) => const RegisterScreen(),
     parentHome: (_) => const ParentHomeScreen(),
     childHome: (_) => const ChildHomeScreen(),
     questionnaire: (_) => const QuestionnaireScreen(),
