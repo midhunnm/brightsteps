@@ -2,8 +2,8 @@ import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
 
-import '../lib/features/games/dyslexia/session.dart';
-import '../lib/features/games/dyslexia/trials.dart';
+import 'package:brightsteps/features/games/dyslexia/session.dart';
+import 'package:brightsteps/features/games/dyslexia/trials.dart';
 
 Trial trial(int n, Category c, String target, String correct, String other) =>
     Trial(n, Level.medium, c, target, correct, [correct, other, 'x', 'z']);

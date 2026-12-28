@@ -2,9 +2,8 @@ import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
 
-import '../lib/features/games/attention/engine.dart';
-import '../lib/features/games/attention/metrics.dart';
-
+import 'package:brightsteps/features/games/attention/engine.dart';
+import 'package:brightsteps/features/games/attention/metrics.dart';
 const g = Stimulus.go;
 const n = Stimulus.noGo;
 

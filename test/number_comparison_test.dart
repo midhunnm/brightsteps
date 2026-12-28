@@ -2,8 +2,8 @@ import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
 
-import '../lib/features/games/dyscalculia/session.dart';
-import '../lib/features/games/dyscalculia/trials.dart';
+import 'package:brightsteps/features/games/dyscalculia/session.dart';
+import 'package:brightsteps/features/games/dyscalculia/trials.dart';
 
 void main() {
   test('generated trials are valid and balanced at every level', () {
