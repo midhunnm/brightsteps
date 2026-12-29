@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+
 import '../features/authentication/presentation/login_screen.dart';
 import '../features/parent/presentation/parent_home_screen.dart';
 import '../features/child/presentation/child_home_screen.dart';
@@ -23,9 +24,21 @@ class AppRoutes {
     login: (_) => const LoginScreen(),
     parentHome: (_) => const ParentHomeScreen(),
     childHome: (_) => const ChildHomeScreen(),
-    questionnaire: (_) => const QuestionnaireScreen(),
     assessment: (_) => const AssessmentScreen(),
     dashboard: (_) => const DashboardScreen(),
     reports: (_) => const ReportsScreen(),
   };
+
+  static Route<dynamic>? onGenerateRoute(RouteSettings settings) {
+    if (settings.name == questionnaire) {
+      final age = settings.arguments as int;
+
+      return MaterialPageRoute(
+        builder: (_) => QuestionnaireScreen(childAge: age),
+        settings: settings,
+      );
+    }
+
+    return null;
+  }
 }
